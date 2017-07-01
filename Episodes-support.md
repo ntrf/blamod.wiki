@@ -15,3 +15,7 @@ Switching is done by specifying _mount point name_ as argument of `blamod_mount`
 - `ep2` : Half-Life 2 Episode 2. [Steam store page](http://store.steampowered.com/app/420/HalfLife_2_Episode_Two/)
 - `hls` : Half-Life : Source. _This one is NOT fully fnctional and never will be._ [Steam store page](http://store.steampowered.com/app/280/HalfLife_Source/)
 - `sdk` : Only Source SDK. Should include content from Ep2, but not maps. This one is intended for custom maps.
+
+# Save files
+
+If you try to load a savefile from another mount point, you're going to be disconnected with error message. So you need to know what mount point you need to use in order to use the save. Right now there is no easy way thorugh this - use your own memory or re-save all your save slots as soon as you reach next episode.
