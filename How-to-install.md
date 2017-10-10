@@ -2,7 +2,7 @@
 
 Starting with version alpha 12 Blamod Reborn is a standalone mod. It requires you to have Steam installed and download Source SDK base 2013, which is available for free. You don't have to buy HL2 or any other source game, but it is recomended, as Blamod Reborn contains no usable content (for now).
 
-Oldere versions (alpha 11 and earlier) required Half-Life 2 aquired through Steam and installed for mod to work.
+Oldere versions (alpha 11 and earlier) required Half-Life 2 aquired through Steam and installed for mod to work. See [How to install (before alpha 12)](https://github.com/ntrf/blamod/wiki/How-to-install-(before-alpha-12)) for more info.
 
 Current version is Windows-only.
 
